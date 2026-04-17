@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Apples",
+    "price": 2.99,
+    "category": "fruits",
+    "description": "Crisp and sweet red apples, perfect for a healthy snack.",
+    "image": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=400&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Organic Bananas",
+    "price": 1.49,
+    "category": "fruits",
+    "description": "Ripe, organic bananas rich in potassium.",
+    "image": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=400&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Carrots",
+    "price": 0.99,
+    "category": "vegetables",
+    "description": "Crunchy orange carrots, great for salads and cooking.",
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=400&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Broccoli",
+    "price": 1.89,
+    "category": "vegetables",
+    "description": "Fresh green broccoli crowns.",
+    "image": "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=400&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Whole Milk",
+    "price": 3.49,
+    "category": "dairy",
+    "description": "1 gallon of fresh whole milk.",
+    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Cheddar Cheese",
+    "price": 4.99,
+    "category": "dairy",
+    "description": "Sharp cheddar cheese block.",
+    "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=400&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Potato Chips",
+    "price": 2.49,
+    "category": "snacks",
+    "description": "Classic salted potato chips.",
+    "image": "https://images.unsplash.com/photo-1599490659213-e2b9527bd087?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Orange Juice",
+    "price": 3.99,
+    "category": "beverages",
+    "description": "100% pure squeezed orange juice.",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&q=80"
+  }
+]
